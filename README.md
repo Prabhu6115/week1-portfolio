@@ -1,4 +1,4 @@
-# week1-portfolio
+# week 1-portfolio
 Personal Portfolio
 Personal Portfolio Website
 A responsive personal portfolio website showcasing skills, projects, and contact information. Built with HTML5, CSS3, and responsive design principles.
